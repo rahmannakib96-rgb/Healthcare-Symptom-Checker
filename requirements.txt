@@ -1,0 +1,5 @@
+# Pinned to the versions this app was last run and tested with.
+streamlit==1.65.0
+groq==1.7.0
+python-dotenv==1.2.4
+PyPDF2==3.0.1
